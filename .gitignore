@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+data/
+outputs/
+catboost_info/
+checkpoints*/
